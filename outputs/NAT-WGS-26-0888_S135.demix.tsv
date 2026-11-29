@@ -5,3 +5,5 @@ abundances	0.99971308 0.00009565 0.00009565 0.00009565
 resid	0.012857895454810944
 coverage	2.253954452730495
 pathogen	SARS-CoV-2
+barcode_version	11_28_2026-06-47
+freyja_version	2.0.8
