@@ -1,6 +1,9 @@
-	NAT-WGS-26-0888_S135.tsv
-summarized	[('Other', 0.9997130766853887), ('Delta', 0.0002869382708494785)]
-lineages	AZ.4 AY.9.2.2 AY.9.2.1 AY.9.2
+	../variants/NAT-WGS-26-0888_S135.tsv
+summarized	[('Other', 0.9997130766416705), ('Delta', 0.0002869382593505985)]
+lineages	AZ.4 AY.9.2.1 AY.9.2 AY.9.2.2
 abundances	0.99971308 0.00009565 0.00009565 0.00009565
-resid	0.012857895249003656
+resid	0.012857895414967083
 coverage	2.253954452730495
+pathogen	SARS-CoV-2
+barcode_version	12_07_2026-06-48
+freyja_version	2.0.8
