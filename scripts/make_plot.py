@@ -57,7 +57,7 @@ for lineage in lineages_yml:
 
 # agg_df = pd.read_csv('agg-masters.tsv', skipinitialspace=True, sep='\t',index_col=0) 
 agg_df = pd.read_csv('../agg_demixed.tsv', skipinitialspace=True, sep='\t',index_col=0) 
-agg_df = agg_df[agg_df['coverage']>50.0] 
+agg_df = agg_df[agg_df['coverage']>20.0] 
 
 from freyja.utils import prepLineageDict, prepSummaryDict
 # agg_df = prepSummaryDict(agg_df)
