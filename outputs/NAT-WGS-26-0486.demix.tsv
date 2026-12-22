@@ -1,9 +1,9 @@
 	../variants/NAT-WGS-26-0486.tsv
-summarized	[('BA.3.2* (BA.3.2.X)', 0.9999999999823991)]
+summarized	[('BA.3.2* (BA.3.2.X)', 0.9999999999813501)]
 lineages	RE.4.2
 abundances	1.00000000
-resid	1.1905567810723028
+resid	1.1905567809099686
 coverage	20.67016687288901
 pathogen	SARS-CoV-2
-barcode_version	12_15_2026-18-48
+barcode_version	12_21_2026-04-39
 freyja_version	2.0.8
